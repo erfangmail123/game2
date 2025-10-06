@@ -1,0 +1,11 @@
+PLACEHOLDER SCENE GUIDE
+-----------------------
+Create the following scenes in your Unity project (exact names used by StoryManager/levels_continuation.json):
+- ApartmentDefense_06 (small apartment interior, tight combat, bullet-time tutorial)
+- NeonStreets_07 (outdoor neon street, chase with NPCs and optional rescue branch)
+- LabyrinthLab_08 (industrial lab, puzzles and turrets, extraction objective)
+- OldMansion_09 (large interior, confrontation and ambush waves)
+- RooftopFinale_10 (rooftop with cover, final boss encounter, choice-driven ending)
+
+For each scene: add an empty GameObject named 'LevelEntry' with a component 'LevelStarter' (or wire StoryManager)
+that triggers start-of-level sequences and registers completion via StoryManager.Instance.OnLevelComplete();
